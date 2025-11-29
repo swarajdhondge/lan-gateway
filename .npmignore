@@ -1,0 +1,23 @@
+# NPM Package Files
+*.tgz
+package-lock.json
+
+# Generated certificates
+.gateway-cert/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test files
+test/
+*.test.js
+
+# Development
+examples/
+*.ps1
+verify-proxy.ps1

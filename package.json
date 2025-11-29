@@ -1,0 +1,45 @@
+{
+  "name": "lan-gateway",
+  "version": "1.0.0",
+  "description": "Share your localhost services over WiFi - Multi-app HTTPS gateway for local development",
+  "main": "lib/gateway.js",
+  "bin": {
+    "lan-gateway": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "lan",
+    "gateway",
+    "proxy",
+    "localhost",
+    "wifi",
+    "https",
+    "reverse-proxy",
+    "local-development",
+    "mobile-testing",
+    "multi-app"
+  ],
+  "author": "Swaraj Dhondge",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swarajdhondge/lan-gateway.git"
+  },
+  "bugs": {
+    "url": "https://github.com/swarajdhondge/lan-gateway/issues"
+  },
+  "homepage": "https://github.com/swarajdhondge/lan-gateway#readme",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "chalk": "^4.1.2",
+    "cross-spawn": "^7.0.6",
+    "detect-port": "^1.6.1",
+    "http-proxy": "^1.18.1",
+    "selfsigned": "^2.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
