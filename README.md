@@ -1,6 +1,6 @@
 # LAN Gateway
 
-Access your localhost apps from any device on your WiFi.
+Access your localhost apps from any device on your WiFi. Vibe coded with Antigravity
 
 ## Why Use This?
 
