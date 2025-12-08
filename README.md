@@ -107,6 +107,29 @@ First time you access the gateway, your browser shows a security warning. This i
 
 Click "Advanced" → "Proceed". You only see this once per device.
 
+## Troubleshooting
+
+### Permission Denied Error (Windows)
+
+If you get `EACCES: permission denied` when starting:
+
+**Cause:** Antivirus software (Quick Heal, Avast, etc.) blocking Node.js from binding to network ports.
+
+**Solution:**
+1. Add Node.js to your antivirus whitelist/exceptions
+2. Or temporarily disable network protection
+3. Or run PowerShell as Administrator
+
+### Port Already in Use
+
+If your specified port is busy, the gateway will automatically try the next available port and notify you.
+
+### Service Won't Start
+
+- Check that `workingDirectory` path exists
+- Verify `startCommand` works when run manually
+- Check service logs in verbose mode: set `"verbosity": "verbose"` in config
+
 ## Add to .gitignore
 
 ```gitignore

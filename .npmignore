@@ -21,3 +21,6 @@ test/
 examples/
 *.ps1
 verify-proxy.ps1
+
+# User-specific config (should not be in package)
+proxy-config.json

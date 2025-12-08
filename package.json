@@ -1,6 +1,6 @@
 {
   "name": "lan-gateway",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Share your localhost services over WiFi - Multi-app HTTPS gateway for local development",
   "main": "lib/gateway.js",
   "bin": {
@@ -41,5 +41,12 @@
   },
   "engines": {
     "node": ">=14.0.0"
-  }
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }
